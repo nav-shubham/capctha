@@ -1,0 +1,21 @@
+[project]
+name = "capctha"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Shubham Kadam", email = "Kadam3010shubham@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "easyocr>=1.7.2",
+    "matplotlib>=3.11.1",
+    "opencv-python>=5.0.0.93",
+]
+
+[project.scripts]
+capctha = "capctha:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
